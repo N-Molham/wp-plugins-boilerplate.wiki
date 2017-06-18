@@ -1,5 +1,11 @@
 **Using this boilerplate is pretty straight forward**
+## Generator option
+1. clone alias tools repo `git clone https://github.com/N-Molham/alias-tools.git`
+2. add the repo directory to the system's global path. ex: [Windows](https://www.computerhope.com/issues/ch000549.htm)
+3. open command line/terminal and navigate to the WP installation plugin's directory
+4. run command `new-plugin`, that's it, just fill in the prompt inputs
 
+## Manual option
 1. Clone the repo `git clone https://github.com/N-Molham/wp-plugins-boilerplate.git woocomeerce-dynamic-pricing`
 2. WordPress best practice is to rename the plugin's main file with the same name as plugin's directly which also the plugin's slug/domain name, ex:
    * `mv init.php woocomeerce-dynamic-pricing.php`
